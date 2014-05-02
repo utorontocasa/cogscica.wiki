@@ -13,6 +13,7 @@ There are many ways that you can contribute:
 * More advanced page layout requires html
   + If you are new to html, learn about it [here](http://www.codecademy.com/tracks/web)
 * Website styling is a combination of:
+  + [Color scheme](https://kuler.adobe.com/create/color-wheel/)
   + [artwork](https://www.udemy.com/blog/gimp-vs-photoshop/)
   + [CSS](http://en.wikipedia.org/wiki/Cascading_Style_Sheets)
   + and [client-side javascript](http://www.w3schools.com/web/web_javascript.asp)
