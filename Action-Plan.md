@@ -1,5 +1,6 @@
 #### What do we want to do?
 
+* Mobile development? Responsive design? leaning toward [bootstrap](http://getbootstrap.com/)
 * Preserve existing URIs
 * Keep a prototype to roll preview updates
 * Collapse multiple executive pages into one
@@ -32,3 +33,14 @@ Daniel Lewis' suggestions
 * Website content proposal procedure
 * CASA Blog???
 * Verbatim Vervaeke
+* CASA Event Gallery
+* More Yoda - Kaya
+* Content Proposal Procedure (with feedback deadlines)
+  1. Draft a proposal for proposed work
+  2. Propose it via listserv?
+  3. If president or 3 execs approve, proceed (unless vetoed?)
+  4. Produce content
+  5. Submit Content
+  6. Ask president/3 execs for conditional RFC (request for comments)
+  7. Implement
+* Content submitted cannot be posthumously revoked for use by CASA (licensing)
