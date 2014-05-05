@@ -5,7 +5,7 @@
 * Collapse multiple executive pages into one
 * Update the graphics
 * Represent all disciplines equally
-* Expand about section
+* Expand 'About' section
 * Contributing courses? Course calendar. 
   + CS
   + Lin
@@ -24,3 +24,11 @@ Daniel Lewis' suggestions
 * Redesign listserv subscription mechanism so that people can choose to receive only certain emails
 * Yearly/Monthly/Weekly events
 * Training new positions? Listserv Op? Facebook admins?
+* Calendar
+* New user? Join our listserv splash
+* Too much nerd - Kaya
+* Exec/User Profiles (that aren't 'Glee') **Human faces**
+* Cog/Brain menu
+* Website content proposal procedure
+* CASA Blog???
+* Verbatim Vervaeke
